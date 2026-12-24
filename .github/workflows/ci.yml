@@ -33,7 +33,7 @@ jobs:
           "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-36" "build-tools;36.0.0"
 
       - name: Secret scan
-        run: ../scripts/secret_scan.sh
+        run: bash ../scripts/secret_scan.sh
 
       - name: Lint, unit tests, debug APK
         run: gradle --no-daemon lintDebug testDebugUnitTest assembleDebug
