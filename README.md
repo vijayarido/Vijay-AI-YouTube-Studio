@@ -6,6 +6,13 @@ research -> script -> fact check -> video -> captions -> thumbnail -> SEO -> upl
 The product specification is the blueprint:
 `Vijay_AI_YouTube_Studio_Complete_Project_Blueprint.pdf` (v1.0, 24 December 2026).
 
+## Download (Phase 1 preview APK)
+
+- Release page: https://github.com/vijayarido/Vijay-AI-YouTube-Studio/releases/tag/v0.1.0-phase1
+- APK: https://github.com/vijayarido/Vijay-AI-YouTube-Studio/releases/download/v0.1.0-phase1/Vijay-AI-YouTube-Studio-v0.1.0-phase1-debug.apk
+
+The APK is debug-signed. Requirement: Android 8.0+ (API 26+).
+
 ## Current status: Phase 1 (foundation) - preview APK
 
 Built in Phase 1:
@@ -27,7 +34,7 @@ Built in Phase 1:
 
 Not built yet (later phases): YouTube OAuth, channel connect, topic research,
 script, fact check, storyboard, TTS, video editor, captions, thumbnail, SEO,
-upload, analytics. See `docs/PHASE_PLAN.md`.
+upload, analytics. See `docs/PHASE_PLAN.md` and `docs/PHASE_1_REPORT.md`.
 
 ## Build
 
@@ -40,10 +47,6 @@ gradle testDebugUnitTest assembleDebug
 ```
 
 Debug APK: `android/app/build/outputs/apk/debug/app-debug.apk`
-
-The APK on GitHub Releases is debug-signed. A release key is needed for Play Store.
-In an Android Studio install, the Gradle wrapper files can be generated with
-`gradle wrapper --gradle-version 8.11.1`.
 
 ## Project layout
 
@@ -73,8 +76,8 @@ in the app; the app encrypts them on the device with Android Keystore.
 - Debug APK only, not a Play Store build.
 - No YouTube connect, no publishing, no analytics yet.
 - App language switch covers screens built so far.
-- No real-device test was run by the coding agent (no device in the build
-  environment). Install on an Android 8+ phone to check.
+- No device test was run by the build pipeline (no device in CI). Install on
+  an Android 8+ phone to check.
 
 ## License
 
