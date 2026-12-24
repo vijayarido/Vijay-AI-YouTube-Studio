@@ -31,17 +31,19 @@ upload, analytics. See `docs/PHASE_PLAN.md`.
 
 ## Build
 
-Requirements: JDK 17, Android SDK with platform 36 and build-tools 36.0.0.
-Gradle wrapper (8.11.1) is included.
+Requirements: JDK 17, Gradle 8.11.1, Android SDK with platform 36 and
+build-tools 36.0.0.
 
 ```bash
 cd android
-./gradlew testDebugUnitTest assembleDebug
+gradle testDebugUnitTest assembleDebug
 ```
 
 Debug APK: `android/app/build/outputs/apk/debug/app-debug.apk`
 
 The APK on GitHub Releases is debug-signed. A release key is needed for Play Store.
+In an Android Studio install, the Gradle wrapper files can be generated with
+`gradle wrapper --gradle-version 8.11.1`.
 
 ## Project layout
 
