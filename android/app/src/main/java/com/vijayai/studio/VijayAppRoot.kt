@@ -50,8 +50,9 @@ fun VijayAppRoot(graph: AppGraph) {
 
     val language = AppLanguage.fromCode(current.language)
     val baseContext = LocalContext.current
-    val configuration = remember(language.code, baseContext) {
-        Configuration(baseContext.resources.configuration).apply {
+    val baseConfiguration = LocalConfiguration.current
+    val configuration = remember(language.code, baseConfiguration) {
+        Configuration(baseConfiguration).apply {
             setLocale(Locale(language.code))
         }
     }
